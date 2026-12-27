@@ -1,0 +1,13 @@
+# Quartus output
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+
+# QuestaSim
+work/
+transcript
+*.wlf
+*.mpf
+*.mti
